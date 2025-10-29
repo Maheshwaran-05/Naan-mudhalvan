@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Java REST Client Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/favicon.ico">
+  <meta name="description" content="Professional 4-page demo site with Java REST client showcase">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Java REST Client</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Fast, Simple Java REST Client</h1>
+        <p>Demo of GET and POST requests using Java 11 HttpClient + Jackson.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#demo">See Demo</a>
+          <a class="btn" href="about.html">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section">
+      <div class="container grid two">
+        <div class="card">
+          <h2>GET Post (Sample API)</h2>
+          <p>Fetch sample post title from JSONPlaceholder.</p>
+          <button id="btnFetch" class="btn primary">Fetch Post</button>
+          <pre id="getResult" class="pre"></pre>
+        </div>
+        <div class="card">
+          <h2>POST Create (Sample API)</h2>
+          <form id="postForm" class="form">
+            <input id="title" placeholder="Title" required />
+            <textarea id="body" placeholder="Body" rows="4"></textarea>
+            <button type="submit" class="btn">Create</button>
+          </form>
+          <pre id="postResult" class="pre"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand">Java REST Client</p>
+        <p class="muted">A clean, modern 4-page demo site.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+target/
+.idea/
+.project
+.classpath
+.settings/
+*.iml
+*.log
+node_modules/
+.env
+
+node_modules/
+.env
+.DS_Store
